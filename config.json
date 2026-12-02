@@ -1,0 +1,12 @@
+{
+  "min_free_percent": 15,
+  "critical_free_percent": 5,
+  "max_folder_mb": 500,
+  "large_file_mb": 100,
+  "max_large_files": 5,
+  "folders_to_watch": [
+    "~/Downloads",
+    "~/Documents"
+  ],
+  "backup_folder": "~/Documents"
+}
